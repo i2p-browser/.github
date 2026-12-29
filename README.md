@@ -6,9 +6,9 @@
 
 <p align="center"><b>Browse I2P, look like everybody else and leave nothing behind.</b></p>
 
-One folder with Firefox and a router for I2P. Start it and you are on I2P, without installing or setting up anything. Close it, and everything it knew about you is deleted.
+Firefox and a router for I2P in one. Start it and you are on I2P, without setting up anything. Close it, and everything it knew about you is deleted.
 
-* **[Download](https://github.com/i2p-browser/browser/releases/latest)** for Linux and Windows, also as a Flatpak
+* **[Download](https://github.com/i2p-browser/browser#download)** for Windows, macOS and Linux
 * **[Documentation](https://github.com/i2p-browser/browser/blob/HEAD/docs/index.md):** how it works, what a site sees of you, and what the browser cannot do
 * **[Source code](https://github.com/i2p-browser/browser)**
 * **[Report a problem](https://github.com/i2p-browser/browser/issues)**
